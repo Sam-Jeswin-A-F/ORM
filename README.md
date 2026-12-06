@@ -61,4 +61,3 @@ admin.site.register(Car, CarAdmin)
 
 ## RESULT
 Thus the program for creating vehicle service Database using ORM hss been executed successfully.
-
